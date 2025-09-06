@@ -1,0 +1,57 @@
+set instance cw posizione
+set instance p1 posizione
+set instance p2 posizione
+set instance r1 robot
+set instance sp1 spazio
+set instance sp2 spazio 
+set instance sp3 spazio 
+set instance box1 box
+set instance box2 box
+set instance box3 box
+set instance box4 box
+set instance bolt contenuto
+set instance valve contenuto 
+set instance tool contenuto 
+set instance ws1 stazione
+set instance ws2 stazione
+
+set predicate (allaposizione cw box1)
+set predicate (allaposizione cw box2)
+set predicate (allaposizione cw box3)
+set predicate (allaposizione cw box4)
+set predicate (allaposizione cw bolt)
+set predicate (allaposizione cw valve)
+set predicate (allaposizione cw tool)
+set predicate (allaposizione cw r1)
+
+set predicate (vuota box1)
+set predicate (vuota box2)
+set predicate (vuota box3)
+set predicate (vuota box4)
+
+set predicate (nonusata box1)
+set predicate (nonusata box2)
+set predicate (nonusata box3)
+set predicate (nonusata box4)
+
+set predicate (libero r1 sp1)
+set predicate (libero r1 sp2)
+set predicate (libero r1 sp3)
+set predicate (non_occupato r1)
+
+set function (= (numspostamenti r1) 0)
+
+set predicate (richiede ws1 bolt)
+set predicate (richiede ws1 valve)
+set predicate (richiede ws1 tool)
+set predicate (richiede ws2 tool)
+set predicate (richiede ws2 bolt)
+
+set predicate (posizioniconnesse cw p1)
+set predicate (posizioniconnesse p1 cw)
+set predicate (posizioniconnesse p1 ws1)
+set predicate (posizioniconnesse ws1 p1)
+set predicate (posizioniconnesse cw p2)
+set predicate (posizioniconnesse p2 cw)
+set predicate (posizioniconnesse p2 ws2)
+set predicate (posizioniconnesse ws2 p2)
